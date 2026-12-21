@@ -188,4 +188,3 @@ My role focused on backend deployment, webhook and messaging integration, API tr
 
 - © OpenStreetMap contributors — [OpenStreetMap copyright and license](https://www.openstreetmap.org/copyright).
 - 使用公開地理資訊及路由服務時，請遵循各服務的使用政策及資料授權條款。
-- 課程專題為小組成果，公開展示及再利用應尊重共同開發者權利。
